@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "ONE BUDDY Food Partner",
+    "slug": "onebuddy-food-partner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.onebuddy.foodpartner"
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "extra": {
+      "EXPO_ROUTER_DISABLE_RN_NAVIGATION_CHECK": "1",
+      "EXPO_PUBLIC_FIREBASE_API_KEY": "AIzaSyBtskfYwNES-E3QcrOYpHcz4XYsUzEzJ8g",
+      "EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN": "food-partner-app-da4c0.firebaseapp.com",
+      "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "food-partner-app-da4c0",
+      "EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET": "food-partner-app-da4c0.firebasestorage.app",
+      "EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID": "637599114222",
+      "EXPO_PUBLIC_FIREBASE_APP_ID": "1:637599114222:web:8e5d7a748f7205de5024ff",
+      "EXPO_PUBLIC_FIREBASE_MEASUREMENT_ID": "G-3P26X9WGST"
+    }
+  }
+}
+
